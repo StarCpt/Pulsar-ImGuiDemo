@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+  <Id>StarCpt/Pulsar-ImGuiDemo</Id>
+  <Author>StarCpt</Author>
+  <FriendlyName>Pulsar ImGui demo</FriendlyName>
+  <Tooltip></Tooltip>
+
+  <Commit>dev folder use only</Commit>
+
+  <Description></Description>
+
+  <NuGetReferences>
+    <PackageReference Include="Hexa.NET.ImGui" Version="2.2.9" />
+    <PackageReference Include="System.Memory" Version="4.6.0" />
+  </NuGetReferences>
+
+</PluginData>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pulsar-ImGuiDemo", "Pulsar-ImGuiDemo\Pulsar-ImGuiDemo.csproj", "{B371D654-4E1B-4801-9336-4A7E0370ADCF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B371D654-4E1B-4801-9336-4A7E0370ADCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B371D654-4E1B-4801-9336-4A7E0370ADCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B371D654-4E1B-4801-9336-4A7E0370ADCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B371D654-4E1B-4801-9336-4A7E0370ADCF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5EA12879-7AE1-4EB6-BDE5-36731C2DFE33}
+	EndGlobalSection
+EndGlobal
